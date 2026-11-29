@@ -1,0 +1,44 @@
+<svg width="210" height="104" viewBox="0 0 210 104" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <style>
+    .px { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .title { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulsePix {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.35; }
+    }
+    .p-blink { animation: pulsePix 1.4s steps(2) infinite; }
+  </style>
+
+  <!-- Hard offset shadow -->
+  <rect x="6" y="6" width="200" height="94" fill="#000000"/>
+  <!-- Card surface -->
+  <rect x="2" y="2" width="200" height="94" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+  <!-- Top window bar -->
+  <rect x="4" y="4" width="196" height="18" fill="#1E3A8A"/>
+  <rect x="10" y="10" width="6" height="6" fill="#EF4444"/>
+  <rect x="20" y="10" width="6" height="6" fill="#FACC15"/>
+  <rect x="30" y="10" width="6" height="6" fill="#22C55E"/>
+  <text x="190" y="16" text-anchor="end" class="px" font-size="9" font-weight="700" fill="#BAE6FD">WEB.01</text>
+
+  <!-- 8-bit Pixel Globe Icon -->
+  <g transform="translate(16, 34)">
+    <rect x="0" y="0" width="38" height="38" fill="#0B1120" stroke="#2563EB" stroke-width="2"/>
+    <rect x="12" y="6" width="14" height="3" fill="#38BDF8"/>
+    <rect x="9" y="9" width="20" height="3" fill="#2563EB"/>
+    <rect x="6" y="12" width="26" height="14" fill="#1D4ED8"/>
+    <rect x="9" y="26" width="20" height="3" fill="#2563EB"/>
+    <rect x="12" y="29" width="14" height="3" fill="#38BDF8"/>
+    <!-- Pixel continents & grid lines -->
+    <rect x="17" y="6" width="4" height="26" fill="#7DD3FC"/>
+    <rect x="6" y="17" width="26" height="4" fill="#7DD3FC"/>
+    <rect x="11" y="12" width="5" height="5" fill="#22C55E"/>
+    <rect x="22" y="21" width="5" height="4" fill="#22C55E"/>
+    <rect x="30" y="5" width="4" height="4" fill="#FACC15" class="p-blink"/>
+  </g>
+
+  <!-- Title & URL Badge -->
+  <text x="66" y="48" class="title" font-size="14" font-weight="800" fill="#F5F5F4">PORTFOLIO</text>
+  <rect x="66" y="56" width="124" height="20" fill="#172554" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="128" y="70" text-anchor="middle" class="px" font-size="10" font-weight="700" fill="#7DD3FC">fthrdevx.my.id</text>
+  <text x="190" y="88" text-anchor="end" class="px" font-size="8.5" fill="#64748B">VISIT SITE &gt;</text>
+</svg>

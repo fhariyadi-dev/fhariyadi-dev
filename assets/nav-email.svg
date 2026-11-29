@@ -1,0 +1,43 @@
+<svg width="210" height="104" viewBox="0 0 210 104" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <style>
+    .px { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .title { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes mailNotif {
+      0%, 49% { transform: translateY(0px); }
+      50%, 100% { transform: translateY(-2px); }
+    }
+    .mail-dot { animation: mailNotif 1.1s steps(2) infinite; }
+  </style>
+
+  <!-- Hard offset shadow -->
+  <rect x="6" y="6" width="200" height="94" fill="#000000"/>
+  <!-- Card surface -->
+  <rect x="2" y="2" width="200" height="94" fill="#0F172A" stroke="#FACC15" stroke-width="2.5"/>
+  <!-- Top window bar -->
+  <rect x="4" y="4" width="196" height="18" fill="#854D0E"/>
+  <rect x="10" y="10" width="6" height="6" fill="#EF4444"/>
+  <rect x="20" y="10" width="6" height="6" fill="#FACC15"/>
+  <rect x="30" y="10" width="6" height="6" fill="#22C55E"/>
+  <text x="190" y="16" text-anchor="end" class="px" font-size="9" font-weight="700" fill="#FEF08A">MAIL.04</text>
+
+  <!-- 8-bit Pixel Envelope Icon -->
+  <g transform="translate(16, 34)">
+    <rect x="0" y="0" width="38" height="38" fill="#0B1120" stroke="#FACC15" stroke-width="2"/>
+    <rect x="6" y="11" width="26" height="18" fill="#FACC15"/>
+    <rect x="8" y="13" width="22" height="14" fill="#1E293B"/>
+    <!-- Pixel V-flap -->
+    <rect x="8" y="13" width="4" height="3" fill="#FACC15"/>
+    <rect x="26" y="13" width="4" height="3" fill="#FACC15"/>
+    <rect x="12" y="16" width="4" height="3" fill="#FACC15"/>
+    <rect x="22" y="16" width="4" height="3" fill="#FACC15"/>
+    <rect x="16" y="19" width="6" height="3" fill="#FEF08A"/>
+    <!-- Unread red pixel badge -->
+    <rect x="28" y="6" width="6" height="6" fill="#EF4444" class="mail-dot"/>
+  </g>
+
+  <!-- Title & Email Badge -->
+  <text x="66" y="48" class="title" font-size="14" font-weight="800" fill="#F5F5F4">EMAIL</text>
+  <rect x="66" y="56" width="124" height="20" fill="#422006" stroke="#FACC15" stroke-width="1.5"/>
+  <text x="128" y="70" text-anchor="middle" class="px" font-size="7.8" font-weight="700" fill="#FEF08A">hallo@fathurrahmanh.me</text>
+  <text x="190" y="88" text-anchor="end" class="px" font-size="8.5" fill="#64748B">SEND MAIL &gt;</text>
+</svg>

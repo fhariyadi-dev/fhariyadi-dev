@@ -1,0 +1,83 @@
+<svg width="900" height="292" viewBox="0 0 900 292" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="creamGrid1" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5DEC9" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip1">
+      <rect x="2" y="2" width="896" height="288" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .px { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .disp { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Cream Grid Canvas -->
+  <g clip-path="url(#cardClip1)">
+    <rect x="2" y="2" width="896" height="288" fill="#F4F0E8"/>
+    <rect x="2" y="2" width="896" height="288" fill="url(#creamGrid1)"/>
+  </g>
+  <rect x="2" y="2" width="896" height="288" rx="16" stroke="#000000" stroke-width="3"/>
+
+  <!-- Top-left FEATURED Badge -->
+  <rect x="20" y="16" width="166" height="24" rx="6" fill="#000000"/>
+  <rect x="17" y="13" width="166" height="24" rx="6" fill="#FACC15" stroke="#000000" stroke-width="2.5"/>
+  <text x="100" y="29" text-anchor="middle" class="px" font-size="10.5" font-weight="800" fill="#111827">PROJECT_01 // FEATURED</text>
+
+  <!-- Browser Window Hard Shadow -->
+  <rect x="44" y="48" width="820" height="224" rx="14" fill="#000000"/>
+  <!-- Browser Window Frame -->
+  <rect x="36" y="40" width="820" height="224" rx="14" fill="#0F1117" stroke="#000000" stroke-width="3.5"/>
+
+  <!-- Browser Top Bar -->
+  <circle cx="62" cy="60" r="6" fill="#EF4444" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="82" cy="60" r="6" fill="#FACC15" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="102" cy="60" r="6" fill="#22C55E" stroke="#000000" stroke-width="1.5"/>
+
+  <!-- URL Pill -->
+  <rect x="176" y="48" width="510" height="24" rx="7" fill="#090B10" stroke="#262B38" stroke-width="1.5"/>
+  <text x="431" y="64" text-anchor="middle" class="px" font-size="11.5" font-weight="700" fill="#FACC15">https://www.fthrdevx.my.id</text>
+
+  <!-- Right Live Pill -->
+  <rect x="728" y="48" width="110" height="24" rx="6" fill="#22C55E" stroke="#000000" stroke-width="2"/>
+  <circle cx="745" cy="60" r="3" fill="#052E16"/>
+  <text x="790" y="64" text-anchor="middle" class="px" font-size="10" font-weight="800" fill="#052E16">TYPESCRIPT</text>
+
+  <!-- Inner Hero Banner Box (Blue Border) -->
+  <rect x="56" y="84" width="780" height="62" rx="10" fill="#141824" stroke="#38BDF8" stroke-width="2.2"/>
+  <!-- Mini Pixel Icon Square -->
+  <rect x="70" y="95" width="40" height="40" rx="8" fill="#0B1120" stroke="#FACC15" stroke-width="2"/>
+  <text x="90" y="120" text-anchor="middle" class="px" font-size="13" font-weight="800" fill="#FACC15">DEV</text>
+
+  <text x="124" y="112" class="disp" font-size="19" font-weight="800" fill="#F5F5F4">PORTOFTHRXYZ — DEVELOPER PORTFOLIO</text>
+  <text x="124" y="132" class="px" font-size="10.5" fill="#94A3B8">Personal Web Portfolio • Neo-Brutalist &amp; Pixel UI • Selected Works Showcase</text>
+
+  <!-- CTA Pill inside Banner -->
+  <rect x="702" y="99" width="120" height="32" rx="8" fill="#2563EB" stroke="#000000" stroke-width="2"/>
+  <text x="762" y="119" text-anchor="middle" class="px" font-size="11" font-weight="800" fill="#FFFFFF">LIVE SITE -&gt;</text>
+
+  <!-- Bottom 3 Color-Coded Subcards -->
+  <!-- Card 1: Yellow -->
+  <rect x="56" y="158" width="250" height="90" rx="10" fill="#141824" stroke="#FACC15" stroke-width="2"/>
+  <rect x="68" y="169" width="112" height="20" rx="5" fill="#FACC15"/>
+  <text x="124" y="182" text-anchor="middle" class="px" font-size="9.5" font-weight="800" fill="#111827">FRONTEND STACK</text>
+  <text x="68" y="208" class="disp" font-size="13.5" font-weight="800" fill="#F5F5F4">React + TypeScript</text>
+  <rect x="68" y="218" width="226" height="20" rx="5" fill="#0B0E16" stroke="#262B38" stroke-width="1"/>
+  <text x="78" y="232" class="px" font-size="9.5" fill="#FACC15">Vite · Tailwind · Motion</text>
+
+  <!-- Card 2: Green -->
+  <rect x="321" y="158" width="250" height="90" rx="10" fill="#141824" stroke="#22C55E" stroke-width="2"/>
+  <rect x="333" y="169" width="118" height="20" rx="5" fill="#22C55E"/>
+  <text x="392" y="182" text-anchor="middle" class="px" font-size="9.5" font-weight="800" fill="#052E16">VISUAL IDENTITY</text>
+  <text x="333" y="208" class="disp" font-size="13.5" font-weight="800" fill="#F5F5F4">Interactive Mockups</text>
+  <rect x="333" y="218" width="226" height="20" rx="5" fill="#0B0E16" stroke="#262B38" stroke-width="1"/>
+  <text x="343" y="232" class="px" font-size="9.5" fill="#4ADE80">Dark/Light · Custom SVGs</text>
+
+  <!-- Card 3: Blue -->
+  <rect x="586" y="158" width="250" height="90" rx="10" fill="#141824" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="598" y="169" width="110" height="20" rx="5" fill="#38BDF8"/>
+  <text x="653" y="182" text-anchor="middle" class="px" font-size="9.5" font-weight="800" fill="#082F49">REPOSITORY</text>
+  <text x="598" y="208" class="disp" font-size="13.5" font-weight="800" fill="#F5F5F4">fhariyadi-dev</text>
+  <rect x="598" y="218" width="226" height="20" rx="5" fill="#0B0E16" stroke="#262B38" stroke-width="1"/>
+  <text x="608" y="232" class="px" font-size="9.5" fill="#7DD3FC">portofthrxyz · Vercel</text>
+</svg>

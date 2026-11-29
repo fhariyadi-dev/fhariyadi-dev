@@ -2,7 +2,12 @@ name: Update YUNA-BOT Arcade Contribution Grid
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */4 * * *"
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/yuna-arcade.svg"
   workflow_dispatch:
 
 permissions:

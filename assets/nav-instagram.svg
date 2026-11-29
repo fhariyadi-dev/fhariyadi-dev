@@ -1,0 +1,44 @@
+<svg width="210" height="104" viewBox="0 0 210 104" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <style>
+    .px { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .title { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes flashStep {
+      0%, 70%, 100% { fill: #FACC15; }
+      75%, 85% { fill: #FFFFFF; }
+    }
+    .cam-flash { animation: flashStep 2.6s steps(2) infinite; }
+  </style>
+
+  <!-- Hard offset shadow -->
+  <rect x="6" y="6" width="200" height="94" fill="#000000"/>
+  <!-- Card surface -->
+  <rect x="2" y="2" width="200" height="94" fill="#0F172A" stroke="#A855F7" stroke-width="2.5"/>
+  <!-- Top window bar -->
+  <rect x="4" y="4" width="196" height="18" fill="#581C87"/>
+  <rect x="10" y="10" width="6" height="6" fill="#EF4444"/>
+  <rect x="20" y="10" width="6" height="6" fill="#FACC15"/>
+  <rect x="30" y="10" width="6" height="6" fill="#22C55E"/>
+  <text x="190" y="16" text-anchor="end" class="px" font-size="9" font-weight="700" fill="#E9D5FF">IG.03</text>
+
+  <!-- 8-bit Pixel Camera Icon -->
+  <g transform="translate(16, 34)">
+    <rect x="0" y="0" width="38" height="38" fill="#0B1120" stroke="#EC4899" stroke-width="2"/>
+    <!-- Camera body -->
+    <rect x="8" y="6" width="22" height="3" fill="#FACC15"/>
+    <rect x="6" y="9" width="26" height="20" fill="#EC4899"/>
+    <rect x="8" y="11" width="22" height="16" fill="#7C3AED"/>
+    <rect x="12" y="29" width="14" height="3" fill="#EC4899"/>
+    <!-- Lens -->
+    <rect x="14" y="14" width="10" height="10" fill="#090D16"/>
+    <rect x="16" y="16" width="6" height="6" fill="#38BDF8"/>
+    <rect x="16" y="16" width="2" height="2" fill="#FFFFFF"/>
+    <!-- Flash pixel -->
+    <rect x="25" y="12" width="3" height="3" class="cam-flash"/>
+  </g>
+
+  <!-- Title & Handle Badge -->
+  <text x="66" y="48" class="title" font-size="14" font-weight="800" fill="#F5F5F4">INSTAGRAM</text>
+  <rect x="66" y="56" width="124" height="20" fill="#3B0764" stroke="#EC4899" stroke-width="1.5"/>
+  <text x="128" y="70" text-anchor="middle" class="px" font-size="10" font-weight="700" fill="#FBCFE8">@fthr.xjz</text>
+  <text x="190" y="88" text-anchor="end" class="px" font-size="8.5" fill="#64748B">FOLLOW ME &gt;</text>
+</svg>

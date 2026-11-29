@@ -1,28 +1,44 @@
-<svg width="900" height="92" viewBox="0 0 900 92" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="footerBg" x1="0" y1="0" x2="900" y2="92" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050915"/>
-      <stop offset="50%" stop-color="#0A142E"/>
-      <stop offset="100%" stop-color="#060D20"/>
-    </linearGradient>
-    <linearGradient id="footerAccent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="50%" stop-color="#00E5FF"/>
-      <stop offset="100%" stop-color="#8B5CF6"/>
-    </linearGradient>
-    <clipPath id="footerClip">
-      <rect x="1" y="1" width="898" height="90" rx="14"/>
-    </clipPath>
-  </defs>
+<svg width="900" height="96" viewBox="0 0 900 96" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
   <style>
-    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .px { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    @keyframes pressStart {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    .blink-start { animation: pressStart 1.2s steps(2) infinite; }
   </style>
-  <g clip-path="url(#footerClip)">
-    <rect width="900" height="92" fill="url(#footerBg)"/>
-    <rect x="0" y="0" width="900" height="3" fill="url(#footerAccent)"/>
-    <text x="450" y="42" text-anchor="middle" class="mono" font-size="13.5" fill="#7DD3FC">CRAFTED BY FATHURRAHMAN HARIYADI — LET'S BUILD SOMETHING GREAT</text>
-    <text x="450" y="68" text-anchor="middle" class="sans" font-size="12" fill="#64748B">fhariyadi-dev · hallo@fathurrahmanh.me · Lampung, Indonesia</text>
+
+  <!-- Hard offset shadow -->
+  <rect x="8" y="8" width="890" height="86" fill="#000000"/>
+  <!-- Main box -->
+  <rect x="4" y="4" width="890" height="86" fill="#0A0E1A" stroke="#F5F5F4" stroke-width="3"/>
+
+  <!-- Top pixel color stripe -->
+  <rect x="6" y="6" width="221" height="4" fill="#2563EB"/>
+  <rect x="227" y="6" width="222" height="4" fill="#22C55E"/>
+  <rect x="449" y="6" width="222" height="4" fill="#FACC15"/>
+  <rect x="671" y="6" width="221" height="4" fill="#7C3AED"/>
+
+  <!-- Left pixel trophy / star -->
+  <g transform="translate(28, 30)">
+    <rect x="4" y="0" width="16" height="4" fill="#FACC15"/>
+    <rect x="0" y="4" width="24" height="8" fill="#FACC15"/>
+    <rect x="4" y="12" width="16" height="4" fill="#CA8A04"/>
+    <rect x="9" y="16" width="6" height="6" fill="#FACC15"/>
+    <rect x="5" y="22" width="14" height="4" fill="#F5F5F4"/>
   </g>
-  <rect x="1" y="1" width="898" height="90" rx="14" stroke="#1E3A5F" stroke-width="1.2"/>
+
+  <!-- Center Copy -->
+  <text x="450" y="42" text-anchor="middle" class="px" font-size="13.5" font-weight="700" fill="#FACC15">STAGE CLEAR // CRAFTED BY FATHURRAHMAN HARIYADI</text>
+  <text x="450" y="66" text-anchor="middle" class="px" font-size="11.5" fill="#CBD5E1">fhariyadi-dev  ·  fthrdevx.my.id  ·  hallo@fathurrahmanh.me  ·  Lampung, Indonesia</text>
+
+  <!-- Right blinking pixel badge -->
+  <rect x="760" y="34" width="108" height="24" fill="#172554" stroke="#38BDF8" stroke-width="2"/>
+  <text x="814" y="50" text-anchor="middle" class="px blink-start" font-size="10.5" font-weight="700" fill="#4ADE80">PRESS START_</text>
+
+  <!-- Corner pixel accents -->
+  <rect x="4" y="4" width="6" height="6" fill="#FACC15"/>
+  <rect x="888" y="4" width="6" height="6" fill="#FACC15"/>
+  <rect x="4" y="84" width="6" height="6" fill="#FACC15"/>
+  <rect x="888" y="84" width="6" height="6" fill="#FACC15"/>
 </svg>
