@@ -17,7 +17,7 @@
   <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
-## `01` // Developer Brief
+## 👋 About Me
 
 <table>
   <tr>
@@ -47,14 +47,12 @@ interests:
 </td>
     <td width="46%" valign="top">
 
-### Current Mission
+### What I'm Up To
 
-- **Building** responsive web apps with **React 19** and **TypeScript** — showcased on [fthrdevx.my.id](https://www.fthrdevx.my.id/).
-- **Developing** personal AI coding workflows & starter kits via [`askyuna-starter-kit`](https://github.com/fhariyadi-dev/askyuna-starter-kit).
-- **Sharpening** software engineering fundamentals across algorithms, data structures, and systems programming in **C++**.
-- **Open to** web development collaborations, open-source projects, and software engineering opportunities.
-
-> *"Code cleanly, ship iteratively, and turn complex ideas into interfaces people enjoy using."*
+- Building web apps with **React** and **TypeScript** — see more on [fthrdevx.my.id](https://www.fthrdevx.my.id/).
+- Experimenting with personal AI agent workflows in [`askyuna-starter-kit`](https://github.com/fhariyadi-dev/askyuna-starter-kit).
+- Learning algorithms, data structures, and systems programming with **C++**.
+- Always open to collaborating on web projects or open-source ideas.
 
 </td>
   </tr>
@@ -64,7 +62,7 @@ interests:
   <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
-## `02` // Tech Deck
+## 🛠️ Stuff I Work With
 
 <div align="center">
 
@@ -96,7 +94,7 @@ interests:
   <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
-## `03` // Selected Works
+## 🚀 Things I've Built
 
 <div align="center">
   <a href="https://github.com/fhariyadi-dev/portofthrxyz">
@@ -149,7 +147,7 @@ interests:
   <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
-## `04` // GitHub Telemetry
+## 📊 GitHub Stats
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fhariyadi-dev&theme=github_dark" alt="GitHub Stats" height="175" />
@@ -174,7 +172,7 @@ interests:
   <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
-## `05` // Pixel Arcade — FATHUR.PX Pac-Commit Maze
+## 👾 Contribution Arcade
 
 <div align="center">
   <img src="./assets/pixel-arcade.svg" alt="FATHUR.PX &amp; 8-Bit Pac-Commit Maze Arcade" width="100%" />
