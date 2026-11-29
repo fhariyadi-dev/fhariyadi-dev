@@ -1,0 +1,28 @@
+<svg width="900" height="24" viewBox="0 0 900 24" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <style>
+    @keyframes blinkPixel {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.35; }
+    }
+    .px-blink { animation: blinkPixel 1.4s steps(2) infinite; }
+  </style>
+  <!-- Left stepped pixel bar -->
+  <rect x="24" y="11" width="90" height="2" fill="#1E293B"/>
+  <rect x="114" y="10" width="120" height="4" fill="#2563EB"/>
+  <rect x="234" y="10" width="140" height="4" fill="#38BDF8"/>
+  <rect x="374" y="10" width="42" height="4" fill="#22C55E"/>
+
+  <!-- Center 8-bit Pixel Gem / Star -->
+  <rect x="434" y="10" width="4" height="4" fill="#38BDF8"/>
+  <rect x="448" y="4" width="4" height="4" fill="#FACC15" class="px-blink"/>
+  <rect x="444" y="8" width="12" height="8" fill="#FACC15"/>
+  <rect x="448" y="16" width="4" height="4" fill="#FACC15" class="px-blink"/>
+  <rect x="448" y="10" width="4" height="4" fill="#FEF08A"/>
+  <rect x="462" y="10" width="4" height="4" fill="#7C3AED"/>
+
+  <!-- Right stepped pixel bar -->
+  <rect x="484" y="10" width="42" height="4" fill="#22C55E"/>
+  <rect x="526" y="10" width="140" height="4" fill="#7C3AED"/>
+  <rect x="666" y="10" width="120" height="4" fill="#2563EB"/>
+  <rect x="786" y="11" width="90" height="2" fill="#1E293B"/>
+</svg>

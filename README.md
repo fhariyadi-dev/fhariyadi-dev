@@ -1,20 +1,20 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Fathurrahman Hariyadi — 8-Bit Pixel Developer Profile" width="100%" />
+  <img src="./assets/pixel-hero.svg" alt="Fathurrahman Hariyadi — 8-Bit Pixel Developer Profile" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <a href="https://www.fthrdevx.my.id/"><img src="./assets/nav-portfolio.svg" alt="Portfolio — www.fthrdevx.my.id" width="210" /></a>&nbsp;
-  <a href="https://github.com/fhariyadi-dev/askyuna-starter-kit"><img src="./assets/nav-ai-agent.svg" alt="AI Agent — @askyuna.ai" width="210" /></a>&nbsp;
-  <a href="https://instagram.com/fthr.xjz"><img src="./assets/nav-instagram.svg" alt="Instagram — @fthr.xjz" width="210" /></a>&nbsp;
-  <a href="mailto:hallo@fathurrahmanh.me"><img src="./assets/nav-email.svg" alt="Email — hallo@fathurrahmanh.me" width="210" /></a>
+  <a href="https://www.fthrdevx.my.id/"><img src="./assets/nav-portfolio.svg" alt="Portfolio — www.fthrdevx.my.id" width="192" /></a>&nbsp;
+  <a href="https://github.com/fhariyadi-dev/askyuna-starter-kit"><img src="./assets/nav-ai-agent.svg" alt="AI Agent — @askyuna.ai" width="192" /></a>&nbsp;
+  <a href="https://instagram.com/fthr.xjz"><img src="./assets/nav-instagram.svg" alt="Instagram — @fthr.xjz" width="192" /></a>&nbsp;
+  <a href="mailto:hallo@fathurrahmanh.me"><img src="./assets/nav-email.svg" alt="Email — hallo@fathurrahmanh.me" width="192" /></a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
 ## `01` // Developer Brief
@@ -61,7 +61,7 @@ interests:
 </table>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
 ## `02` // Tech Deck
@@ -93,7 +93,7 @@ interests:
 </div>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
 ## `03` // Selected Works
@@ -146,7 +146,7 @@ interests:
 </div>
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
 ## `04` // GitHub Telemetry
@@ -171,17 +171,17 @@ interests:
 <br />
 
 <div align="center">
-  <img src="./assets/divider.svg" alt="divider" width="100%" />
+  <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </div>
 
 ## `05` // Pixel Arcade — FATHUR.PX Pac-Commit Maze
 
 <div align="center">
-  <img src="./assets/yuna-arcade.svg" alt="FATHUR.PX &amp; 8-Bit Pac-Commit Maze Arcade" width="100%" />
+  <img src="./assets/pixel-arcade.svg" alt="FATHUR.PX &amp; 8-Bit Pac-Commit Maze Arcade" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/footer-banner.svg" alt="Footer Banner" width="100%" />
+  <img src="./assets/pixel-footer.svg" alt="Footer Banner" width="100%" />
 </div>

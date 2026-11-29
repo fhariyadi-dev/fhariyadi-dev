@@ -7,7 +7,7 @@ on:
     branches:
       - main
     paths-ignore:
-      - "assets/yuna-arcade.svg"
+      - "assets/pixel-arcade.svg"
   workflow_dispatch:
 
 permissions:
@@ -35,6 +35,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/yuna-arcade.svg
+          git add assets/pixel-arcade.svg
           git diff --cached --quiet || git commit -m "chore: refresh YUNA-BOT contribution arcade grid"
           git push

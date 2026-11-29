@@ -788,7 +788,7 @@ def main() -> None:
     svg = build_svg(columns, month_labels, active_days)
 
     repo_root = Path(__file__).resolve().parent.parent
-    out_path = repo_root / "assets" / "yuna-arcade.svg"
+    out_path = repo_root / "assets" / "pixel-arcade.svg"
     out_path.write_text(svg, encoding="utf-8")
     print(f"Generated {out_path} ({len(svg)} bytes, {len(columns)} weeks, {active_days} active days)")
 

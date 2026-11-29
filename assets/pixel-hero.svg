@@ -1,0 +1,380 @@
+<svg width="900" height="280" viewBox="0 0 900 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="pixelFrameClip">
+      <rect x="4" y="4" width="892" height="272"/>
+    </clipPath>
+    <pattern id="pixelGridBg" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#161E31" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="pixelBlueWhite" x1="0" y1="68" x2="0" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="42%" stop-color="#E0F2FE"/>
+      <stop offset="72%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .px { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+
+    @keyframes cloudDriftA {
+      0% { transform: translateX(-140px); }
+      100% { transform: translateX(960px); }
+    }
+    @keyframes cloudDriftB {
+      0% { transform: translateX(940px); }
+      100% { transform: translateX(-180px); }
+    }
+    @keyframes shipFly {
+      0% { transform: translate(-80px, 0px); }
+      25% { transform: translate(200px, -6px); }
+      50% { transform: translate(480px, 0px); }
+      75% { transform: translate(740px, -4px); }
+      100% { transform: translate(980px, 0px); }
+    }
+    @keyframes twinkleStep {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.25; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes coinSpin {
+      0%, 100% { transform: scaleX(1); }
+      25% { transform: scaleX(0.45); }
+      50% { transform: scaleX(0.18); }
+      75% { transform: scaleX(0.45); }
+    }
+    @keyframes slimeBounce {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes flameFlicker {
+      0%, 49% { opacity: 1; transform: scaleX(1); }
+      50%, 100% { opacity: 0.55; transform: scaleX(0.7); }
+    }
+    @keyframes windowGlow {
+      0%, 60% { opacity: 0.95; }
+      61%, 100% { opacity: 0.25; }
+    }
+    @keyframes letterWave {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes subtitleSlide {
+      0%, 100% { transform: translateX(0px); opacity: 1; }
+      25% { transform: translateX(-4px); opacity: 0.92; }
+      50% { transform: translateX(0px); opacity: 1; }
+      75% { transform: translateX(4px); opacity: 0.92; }
+    }
+    @keyframes chipHoverA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
+    @keyframes chipHoverB {
+      0%, 100% { transform: translateY(-2px); }
+      50% { transform: translateY(0px); }
+    }
+
+    .cloud-a { animation: cloudDriftA 34s linear infinite; }
+    .cloud-b { animation: cloudDriftB 44s linear infinite; }
+    .pixel-ship { animation: shipFly 13s steps(64) infinite; }
+    .star-a { animation: twinkleStep 1.6s steps(2) infinite; }
+    .star-b { animation: twinkleStep 2.2s steps(2) 0.7s infinite; }
+    .star-c { animation: twinkleStep 1.9s steps(2) 1.2s infinite; }
+    .cursor-blink { animation: blinkCursor 0.9s steps(2) infinite; }
+    .coin-anim { transform-box: fill-box; transform-origin: center; animation: coinSpin 1.4s steps(4) infinite; }
+    .slime-anim { animation: slimeBounce 1.1s steps(2) infinite; }
+    .flame-anim { transform-box: fill-box; transform-origin: right center; animation: flameFlicker 0.35s steps(2) infinite; }
+    .win-a { animation: windowGlow 3.2s steps(2) infinite; }
+    .win-b { animation: windowGlow 4.4s steps(2) 1.4s infinite; }
+    .name-wave { animation: letterWave 2.4s ease-in-out infinite; }
+    .subtitle-anim { animation: subtitleSlide 3.6s ease-in-out infinite; }
+    .chip-a { animation: chipHoverA 2.2s steps(2) infinite; }
+    .chip-b { animation: chipHoverB 2.2s steps(2) infinite; }
+  </style>
+
+  <!-- Outer Hard Pixel Shadow & Frame -->
+  <rect x="8" y="8" width="892" height="272" fill="#000000" shape-rendering="crispEdges"/>
+  <rect x="4" y="4" width="892" height="272" fill="#0A0E1A" shape-rendering="crispEdges"/>
+
+  <g clip-path="url(#pixelFrameClip)" shape-rendering="crispEdges">
+    <!-- Sky & Pixel Grid -->
+    <rect x="4" y="4" width="892" height="272" fill="#0A0E1A"/>
+    <rect x="4" y="4" width="892" height="272" fill="url(#pixelGridBg)"/>
+
+    <!-- Subtle Banded 8-bit Night Horizon -->
+    <rect x="4" y="168" width="892" height="28" fill="#0E1528"/>
+    <rect x="4" y="196" width="892" height="24" fill="#111B33"/>
+    <rect x="4" y="220" width="892" height="56" fill="#090D16"/>
+
+    <!-- Top HUD Strip -->
+    <rect x="4" y="4" width="892" height="32" fill="#111827"/>
+    <rect x="4" y="36" width="892" height="3" fill="#2563EB"/>
+
+    <!-- 3x 8-bit Pixel Hearts (Top Left) -->
+    <g transform="translate(20, 12)">
+      <rect x="2" y="0" width="4" height="2" fill="#EF4444"/><rect x="8" y="0" width="4" height="2" fill="#EF4444"/>
+      <rect x="0" y="2" width="14" height="4" fill="#EF4444"/>
+      <rect x="2" y="2" width="2" height="2" fill="#FCA5A5"/>
+      <rect x="2" y="6" width="10" height="2" fill="#EF4444"/>
+      <rect x="4" y="8" width="6" height="2" fill="#EF4444"/>
+      <rect x="6" y="10" width="2" height="2" fill="#EF4444"/>
+      <g transform="translate(18, 0)">
+        <rect x="2" y="0" width="4" height="2" fill="#EF4444"/><rect x="8" y="0" width="4" height="2" fill="#EF4444"/>
+        <rect x="0" y="2" width="14" height="4" fill="#EF4444"/>
+        <rect x="2" y="2" width="2" height="2" fill="#FCA5A5"/>
+        <rect x="2" y="6" width="10" height="2" fill="#EF4444"/>
+        <rect x="4" y="8" width="6" height="2" fill="#EF4444"/>
+        <rect x="6" y="10" width="2" height="2" fill="#EF4444"/>
+      </g>
+      <g transform="translate(36, 0)">
+        <rect x="2" y="0" width="4" height="2" fill="#EF4444"/><rect x="8" y="0" width="4" height="2" fill="#EF4444"/>
+        <rect x="0" y="2" width="14" height="4" fill="#EF4444"/>
+        <rect x="2" y="2" width="2" height="2" fill="#FCA5A5"/>
+        <rect x="2" y="6" width="10" height="2" fill="#EF4444"/>
+        <rect x="4" y="8" width="6" height="2" fill="#EF4444"/>
+        <rect x="6" y="10" width="2" height="2" fill="#EF4444"/>
+      </g>
+    </g>
+    <text x="84" y="24" class="px" font-size="11" font-weight="700" fill="#F5F5F4">P1 // FATHUR</text>
+
+    <!-- HUD Center Role Pill -->
+    <rect x="306" y="10" width="288" height="20" fill="#0A0E1A"/>
+    <rect x="306" y="10" width="288" height="2" fill="#FACC15"/>
+    <rect x="306" y="28" width="288" height="2" fill="#FACC15"/>
+    <rect x="306" y="10" width="2" height="20" fill="#FACC15"/>
+    <rect x="592" y="10" width="2" height="20" fill="#FACC15"/>
+    <text x="446" y="24" text-anchor="middle" class="px" font-size="10.5" font-weight="700" fill="#FACC15" letter-spacing="0.8">SOFTWARE &amp; WEB DEVELOPER</text>
+    <rect x="568" y="15" width="6" height="10" fill="#22C55E" class="cursor-blink"/>
+
+    <!-- HUD Right Status -->
+    <rect x="756" y="14" width="8" height="8" fill="#22C55E" class="star-a"/>
+    <text x="772" y="23" class="px" font-size="10.5" font-weight="700" fill="#4ADE80">LVL 99 · ONLINE</text>
+
+    <!-- Twinkling 8-bit Pixel Stars -->
+    <g class="star-a">
+      <rect x="52" y="64" width="4" height="4" fill="#FACC15"/>
+      <rect x="48" y="68" width="12" height="4" fill="#FACC15"/>
+      <rect x="52" y="72" width="4" height="4" fill="#FACC15"/>
+      <rect x="816" y="96" width="4" height="4" fill="#38BDF8"/>
+      <rect x="812" y="100" width="12" height="4" fill="#38BDF8"/>
+      <rect x="816" y="104" width="4" height="4" fill="#38BDF8"/>
+    </g>
+    <g class="star-b">
+      <rect x="148" y="92" width="3" height="3" fill="#38BDF8"/>
+      <rect x="145" y="95" width="9" height="3" fill="#38BDF8"/>
+      <rect x="148" y="98" width="3" height="3" fill="#38BDF8"/>
+      <rect x="734" y="64" width="3" height="3" fill="#A78BFA"/>
+      <rect x="731" y="67" width="9" height="3" fill="#A78BFA"/>
+      <rect x="734" y="70" width="3" height="3" fill="#A78BFA"/>
+    </g>
+    <g class="star-c">
+      <rect x="104" y="138" width="4" height="4" fill="#A78BFA"/>
+      <rect x="780" y="142" width="4" height="4" fill="#FACC15"/>
+      <rect x="242" y="54" width="3" height="3" fill="#F5F5F4"/>
+      <rect x="652" y="56" width="3" height="3" fill="#22C55E"/>
+    </g>
+
+    <!-- Drifting 8-bit Pixel Clouds -->
+    <g class="cloud-a" opacity="0.55">
+      <rect x="16" y="56" width="36" height="8" fill="#1E293B"/>
+      <rect x="8" y="64" width="56" height="8" fill="#1E293B"/>
+      <rect x="0" y="72" width="72" height="8" fill="#334155"/>
+    </g>
+    <g class="cloud-b" opacity="0.45">
+      <rect x="12" y="114" width="28" height="6" fill="#1E293B"/>
+      <rect x="4" y="120" width="48" height="6" fill="#1E293B"/>
+      <rect x="0" y="126" width="60" height="6" fill="#334155"/>
+    </g>
+
+    <!-- Animated 8-bit Pixel Spaceship Flying Across Top Sky -->
+    <g transform="translate(0, 48)">
+      <g class="pixel-ship">
+        <g class="flame-anim">
+          <rect x="0" y="6" width="6" height="4" fill="#EF4444"/>
+          <rect x="6" y="5" width="6" height="6" fill="#FACC15"/>
+        </g>
+        <rect x="12" y="4" width="12" height="8" fill="#38BDF8"/>
+        <rect x="16" y="0" width="6" height="4" fill="#2563EB"/>
+        <rect x="16" y="12" width="6" height="4" fill="#2563EB"/>
+        <rect x="24" y="6" width="8" height="4" fill="#F5F5F4"/>
+        <rect x="18" y="6" width="4" height="4" fill="#FACC15"/>
+      </g>
+    </g>
+
+    <!-- 8-bit Pixel City Skyline Silhouettes -->
+    <rect x="12" y="168" width="28" height="52" fill="#151E34"/>
+    <rect x="44" y="150" width="34" height="70" fill="#19233D"/>
+    <rect x="82" y="180" width="24" height="40" fill="#131B2E"/>
+    <rect x="52" y="158" width="6" height="6" fill="#FACC15" class="win-a"/>
+    <rect x="64" y="158" width="6" height="6" fill="#38BDF8" class="win-b"/>
+    <rect x="52" y="172" width="6" height="6" fill="#38BDF8" class="win-b"/>
+    <rect x="20" y="178" width="6" height="6" fill="#22C55E" class="win-a"/>
+    <rect x="20" y="192" width="6" height="6" fill="#FACC15" class="win-b"/>
+
+    <rect x="794" y="178" width="26" height="42" fill="#131B2E"/>
+    <rect x="824" y="148" width="36" height="72" fill="#19233D"/>
+    <rect x="864" y="166" width="26" height="54" fill="#151E34"/>
+    <rect x="832" y="158" width="6" height="6" fill="#FACC15" class="win-b"/>
+    <rect x="844" y="158" width="6" height="6" fill="#22C55E" class="win-a"/>
+    <rect x="832" y="174" width="6" height="6" fill="#38BDF8" class="win-a"/>
+    <rect x="872" y="176" width="6" height="6" fill="#FACC15" class="win-b"/>
+
+    <!-- Animated 8-bit Pixel Slime / Companion Mascot -->
+    <g transform="translate(124, 198)">
+      <g class="slime-anim">
+        <rect x="6" y="0" width="12" height="3" fill="#22C55E"/>
+        <rect x="3" y="3" width="18" height="3" fill="#22C55E"/>
+        <rect x="0" y="6" width="24" height="9" fill="#22C55E"/>
+        <rect x="3" y="15" width="18" height="3" fill="#16A34A"/>
+        <rect x="4" y="4" width="4" height="2" fill="#86EFAC"/>
+        <rect x="6" y="8" width="3" height="4" fill="#090D16"/>
+        <rect x="15" y="8" width="3" height="4" fill="#090D16"/>
+        <rect x="10" y="12" width="4" height="2" fill="#090D16"/>
+      </g>
+    </g>
+
+    <!-- Spinning 8-bit Pixel Coin -->
+    <g transform="translate(748, 194)">
+      <g class="coin-anim">
+        <rect x="4" y="0" width="10" height="2" fill="#FACC15"/>
+        <rect x="2" y="2" width="14" height="14" fill="#FACC15"/>
+        <rect x="0" y="4" width="18" height="10" fill="#FACC15"/>
+        <rect x="4" y="16" width="10" height="2" fill="#CA8A04"/>
+        <rect x="7" y="4" width="4" height="10" fill="#FEF08A"/>
+      </g>
+    </g>
+
+    <!-- 8-Bit Pixel Bitmap Font Name (Blue-White Gradient + Wave Animation) -->
+    <g id="pixelNameTitle">
+      <g class="name-wave" style="animation-delay: 0.00s;">
+        <rect x="142.2" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="147.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="153.2" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="158.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="164.2" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="142.2" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="142.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="142.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="147.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="153.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="158.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="142.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="142.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="142.2" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="139.2" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="144.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="150.2" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="155.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="161.2" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="139.2" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="139.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="139.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="144.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="150.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="155.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="139.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="139.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="139.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.08s;">
+        <rect x="180.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="186.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="191.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="197.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="180.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="186.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="191.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="197.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="175.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="197.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="180.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="186.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="191.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="197.2" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="177.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="183.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="188.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="194.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="177.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="183.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="188.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="194.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="172.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="194.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="177.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="183.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="188.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="194.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.16s;">
+        <rect x="213.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="213.8" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="208.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="213.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="219.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="224.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="213.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="213.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="213.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="224.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="219.2" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="210.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="210.8" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="205.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="210.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="216.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="221.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="210.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="210.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="210.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="221.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="216.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.24s;">
+        <rect x="235.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="235.8" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="235.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="241.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="246.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="252.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="235.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="257.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="235.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="257.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="235.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="257.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="235.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="257.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="232.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="232.8" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="232.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="238.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="243.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="249.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="232.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="254.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="232.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="254.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="232.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="254.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="232.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="254.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.32s;">
+        <rect x="268.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="290.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="268.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="290.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="268.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="290.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="268.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="285.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="290.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="274.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="279.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="290.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="265.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="287.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="265.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="287.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="265.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="287.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="265.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="282.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="287.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="271.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="276.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="287.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.40s;">
+        <rect x="301.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="312.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="318.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="301.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="307.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="301.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="301.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="301.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="298.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="309.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="315.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="298.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="304.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="298.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="298.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="298.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.48s;">
+        <rect x="329.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="340.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="345.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="329.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="334.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="329.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="329.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="329.2" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="326.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="337.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="342.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="326.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="331.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="326.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="326.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="326.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.56s;">
+        <rect x="362.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="367.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="373.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="378.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="362.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="367.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="373.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="378.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="356.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="378.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="362.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="367.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="373.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="378.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="359.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="364.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="370.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="375.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="359.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="364.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="370.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="375.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="353.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="375.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="359.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="364.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="370.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="375.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.64s;">
+        <rect x="389.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="389.8" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="389.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="395.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="400.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="406.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="389.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="411.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="389.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="411.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="389.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="411.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="389.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="411.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="386.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="386.8" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="386.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="392.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="397.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="403.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="386.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="408.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="386.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="408.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="386.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="408.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="386.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="408.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.72s;">
+        <rect x="422.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="428.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="439.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="422.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="433.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="444.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="422.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="433.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="444.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="422.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="433.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="444.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="422.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="444.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="419.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="425.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="436.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="419.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="430.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="441.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="419.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="430.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="441.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="419.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="430.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="441.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="419.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="441.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.80s;">
+        <rect x="461.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="466.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="472.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="477.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="461.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="466.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="472.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="477.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="455.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="477.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="461.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="466.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="472.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="477.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="458.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="463.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="469.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="474.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="458.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="463.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="469.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="474.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="452.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="474.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="458.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="463.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="469.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="474.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.88s;">
+        <rect x="488.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="494.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="499.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="505.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="488.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="510.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="488.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="510.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="488.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="510.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="488.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="510.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="485.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="491.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="496.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="502.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="485.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="507.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="485.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="507.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="485.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="507.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="485.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="507.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 0.96s;">
+        <rect x="543.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="543.8" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="543.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="543.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="549.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="554.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="560.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="543.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="543.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="543.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="565.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="540.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="540.8" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="540.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="540.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="546.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="551.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="557.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="540.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="540.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="540.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="562.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.04s;">
+        <rect x="582.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="587.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="593.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="598.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="582.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="587.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="593.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="598.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="576.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="598.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="582.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="587.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="593.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="598.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="579.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="584.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="590.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="595.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="579.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="584.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="590.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="595.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="573.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="595.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="579.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="584.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="590.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="595.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.12s;">
+        <rect x="609.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="620.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="626.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="609.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="615.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="609.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="609.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="609.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="606.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="617.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="623.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="606.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="612.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="606.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="606.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="606.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.20s;">
+        <rect x="637.2" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="642.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="637.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="642.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="637.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="642.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="637.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="642.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="637.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="642.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="637.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="642.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="634.2" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="639.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="634.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="639.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="634.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="639.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="634.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="639.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="634.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="639.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="634.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="639.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.28s;">
+        <rect x="653.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="675.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="653.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="675.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="659.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="664.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="670.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="675.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="675.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="659.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="664.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="670.2" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="650.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="672.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="650.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="672.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="656.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="661.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="667.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="672.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="672.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="656.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="661.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="667.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.36s;">
+        <rect x="692.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="697.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="703.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="708.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="692.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="697.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="703.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="708.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="686.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="708.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="692.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="697.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="703.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="708.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="689.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="694.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="700.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="705.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="689.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="694.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="700.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="705.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="683.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="705.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="689.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="694.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="700.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="705.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.44s;">
+        <rect x="741.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="741.8" y="76.5" width="5.5" height="5.5" fill="#000000"/><rect x="725.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="730.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="736.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="741.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="719.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="741.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="719.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="741.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="719.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="741.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="725.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="730.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="736.2" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="741.8" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="738.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="738.8" y="73.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="722.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="727.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="733.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="738.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="716.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="738.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="716.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="738.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="716.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="738.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="722.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="727.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="733.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="738.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+      <g class="name-wave" style="animation-delay: 1.52s;">
+        <rect x="752.8" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="758.2" y="71.0" width="5.5" height="5.5" fill="#000000"/><rect x="752.8" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="758.2" y="82.0" width="5.5" height="5.5" fill="#000000"/><rect x="752.8" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="758.2" y="87.5" width="5.5" height="5.5" fill="#000000"/><rect x="752.8" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="758.2" y="93.0" width="5.5" height="5.5" fill="#000000"/><rect x="752.8" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="758.2" y="98.5" width="5.5" height="5.5" fill="#000000"/><rect x="752.8" y="104.0" width="5.5" height="5.5" fill="#000000"/><rect x="758.2" y="104.0" width="5.5" height="5.5" fill="#000000"/>
+        <rect x="749.8" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="755.2" y="68.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="749.8" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="755.2" y="79.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="749.8" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="755.2" y="84.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="749.8" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="755.2" y="90.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="749.8" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="755.2" y="95.5" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="749.8" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/><rect x="755.2" y="101.0" width="5.5" height="5.5" fill="url(#pixelBlueWhite)"/>
+      </g>
+    </g>
+
+    <!-- Animated Subtitle: Web Engineering • Software Engineering + Blinking Cursor -->
+    <g class="subtitle-anim">
+      <text x="444" y="138" text-anchor="middle" class="px" font-size="14" font-weight="700" fill="#CBD5E1">&gt; Web Engineering  •  Software Engineering</text>
+      <rect x="634" y="126" width="8" height="14" fill="#38BDF8" class="cursor-blink"/>
+    </g>
+
+    <!-- Two Animated Pixel-Framed Handle Badges -->
+    <g class="chip-a">
+      <rect x="292" y="162" width="148" height="28" fill="#000000"/>
+      <rect x="288" y="158" width="148" height="28" fill="#172554" stroke="#38BDF8" stroke-width="2"/>
+      <rect x="296" y="169" width="6" height="6" fill="#38BDF8"/>
+      <text x="369" y="176" text-anchor="middle" class="px" font-size="11.5" font-weight="700" fill="#E0F2FE">fhariyadi-dev</text>
+    </g>
+
+    <g class="chip-b">
+      <rect x="468" y="162" width="148" height="28" fill="#000000"/>
+      <rect x="464" y="158" width="148" height="28" fill="#143326" stroke="#22C55E" stroke-width="2"/>
+      <rect x="472" y="169" width="6" height="6" fill="#22C55E"/>
+      <text x="545" y="176" text-anchor="middle" class="px" font-size="11.5" font-weight="700" fill="#DCFCE7">@askyuna.ai</text>
+    </g>
+
+    <!-- Pixel Ground Track & Bottom Info Bar -->
+    <rect x="4" y="218" width="892" height="4" fill="#2563EB"/>
+    <rect x="4" y="222" width="892" height="4" fill="#1E293B"/>
+    <rect x="32" y="222" width="24" height="4" fill="#FACC15"/>
+    <rect x="116" y="222" width="24" height="4" fill="#22C55E"/>
+    <rect x="200" y="222" width="24" height="4" fill="#7C3AED"/>
+    <rect x="676" y="222" width="24" height="4" fill="#7C3AED"/>
+    <rect x="760" y="222" width="24" height="4" fill="#22C55E"/>
+    <rect x="844" y="222" width="24" height="4" fill="#FACC15"/>
+
+    <text x="450" y="250" text-anchor="middle" class="px" font-size="11" font-weight="600" fill="#94A3B8">LAMPUNG, INDONESIA  ·  WWW.FTHRDEVX.MY.ID  ·  HALLO@FATHURRAHMANH.ME</text>
+
+    <!-- Bottom Multi-Color 8-bit Pixel Stripe -->
+    <rect x="4" y="270" width="223" height="6" fill="#2563EB"/>
+    <rect x="227" y="270" width="223" height="6" fill="#22C55E"/>
+    <rect x="450" y="270" width="223" height="6" fill="#FACC15"/>
+    <rect x="673" y="270" width="223" height="6" fill="#7C3AED"/>
+  </g>
+
+  <!-- Crisp Pixel Outer Border + Corner Squares -->
+  <rect x="4" y="4" width="892" height="272" stroke="#F5F5F4" stroke-width="3" shape-rendering="crispEdges"/>
+  <rect x="4" y="4" width="8" height="8" fill="#FACC15" shape-rendering="crispEdges"/>
+  <rect x="888" y="4" width="8" height="8" fill="#FACC15" shape-rendering="crispEdges"/>
+  <rect x="4" y="268" width="8" height="8" fill="#FACC15" shape-rendering="crispEdges"/>
+  <rect x="888" y="268" width="8" height="8" fill="#FACC15" shape-rendering="crispEdges"/>
+</svg>
