@@ -783,6 +783,7 @@
     <rect x="835" y="153" width="9" height="9" fill="#141A29"/>
     <rect x="835" y="164" width="9" height="9" fill="#141A29"/>
     <rect x="846" y="98" width="9" height="9" fill="#141A29"/>
+    <rect x="846" y="109" width="9" height="9" fill="#141A29"/>
 
     <!-- Real Green Commit Tiles (Eaten sequentially as Pac-Man passes each cell!) -->
     <g class="eat-24_0"><rect x="318" y="109" width="9" height="9" fill="#006D32"/><rect x="319" y="110" width="2" height="2" fill="#15803D"/></g>
