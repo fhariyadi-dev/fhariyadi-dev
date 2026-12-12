@@ -238,7 +238,7 @@
     <text x="569" y="25" text-anchor="middle" class="px" font-size="10" font-weight="800" fill="#7DD3FC">STREAK 5D</text>
 
     <rect x="628" y="10" width="122" height="22" fill="#0A0E1A" stroke="#FACC15" stroke-width="2"/>
-    <text x="689" y="25" text-anchor="middle" class="px" font-size="10" font-weight="800" fill="#FACC15">SCORE 06250</text>
+    <text x="689" y="25" text-anchor="middle" class="px" font-size="10" font-weight="800" fill="#FACC15">SCORE 06400</text>
 
     <rect x="758" y="10" width="118" height="22" fill="#14532D" stroke="#22C55E" stroke-width="2"/>
     <text x="817" y="25" text-anchor="middle" class="px" font-size="10" font-weight="800" fill="#86EFAC">53W REAL GRID</text>
@@ -356,13 +356,13 @@
     <!-- RPG Level & XP Bar inside Left Panel -->
     <text x="32" y="220" class="px" font-size="9" font-weight="800" fill="#FACC15">LVL 09</text>
     <rect x="78" y="212" width="144" height="9" fill="#090D16" stroke="#334155" stroke-width="1"/>
-    <rect x="80" y="214" width="140" height="5" fill="#22C55E"/>
+    <rect x="80" y="214" width="28" height="5" fill="#22C55E"/>
 
     <!-- Equalizer + Status -->
     <rect x="32" y="229" width="4" height="13" fill="#22C55E" class="eq1"/>
     <rect x="39" y="229" width="4" height="13" fill="#38BDF8" class="eq2"/>
     <rect x="46" y="229" width="4" height="13" fill="#FACC15" class="eq3"/>
-    <text x="58" y="241" class="px" font-size="9" font-weight="700" fill="#94A3B8">XP 100% · CHOMP MODE</text>
+    <text x="58" y="241" class="px" font-size="9" font-weight="700" fill="#94A3B8">XP 20% · CHOMP MODE</text>
 
     <!-- RIGHT ARENA: PAC-MAN EATING REAL GREEN COMMIT TILES -->
     <rect x="252" y="50" width="624" height="206" fill="#0B1020" stroke="#2563EB" stroke-width="2.5"/>
@@ -812,7 +812,8 @@
     <g class="eat-42_0"><rect x="725" y="131" width="9" height="9" fill="#0E4429"/><rect x="726" y="132" width="2" height="2" fill="#196127"/></g>
     <g class="eat-61_5"><rect x="725" y="142" width="9" height="9" fill="#0E4429"/><rect x="726" y="143" width="2" height="2" fill="#196127"/></g>
     <g class="eat-42_0"><rect x="736" y="131" width="9" height="9" fill="#26A641"/><rect x="737" y="132" width="2" height="2" fill="#4ADE80"/></g>
-    <g class="eat-61_5"><rect x="736" y="142" width="9" height="9" fill="#0E4429"/><rect x="737" y="143" width="2" height="2" fill="#196127"/></g>
+    <g class="eat-61_5"><rect x="736" y="142" width="9" height="9" fill="#006D32"/><rect x="737" y="143" width="2" height="2" fill="#15803D"/></g>
+    <g class="eat-88_5"><rect x="736" y="164" width="9" height="9" fill="#0E4429"/><rect x="737" y="165" width="2" height="2" fill="#196127"/></g>
     <g class="eat-10_5"><rect x="747" y="98" width="9" height="9" fill="#006D32"/><rect x="748" y="99" width="2" height="2" fill="#15803D"/></g>
     <g class="eat-40_5"><rect x="747" y="131" width="9" height="9" fill="#006D32"/><rect x="748" y="132" width="2" height="2" fill="#15803D"/></g>
     <g class="eat-40_5"><rect x="758" y="131" width="9" height="9" fill="#0E4429"/><rect x="759" y="132" width="2" height="2" fill="#196127"/></g>
@@ -832,7 +833,7 @@
     <g class="eat-13_5"><rect x="835" y="109" width="9" height="9" fill="#0E4429"/><rect x="836" y="110" width="2" height="2" fill="#196127"/></g>
     <g class="eat-90_0"><rect x="835" y="164" width="9" height="9" fill="#0E4429"/><rect x="836" y="165" width="2" height="2" fill="#196127"/></g>
     <g class="eat-64_5"><rect x="846" y="153" width="9" height="9" fill="#26A641"/><rect x="847" y="154" width="2" height="2" fill="#4ADE80"/></g>
-    <g class="eat-90_0"><rect x="846" y="164" width="9" height="9" fill="#006D32"/><rect x="847" y="165" width="2" height="2" fill="#15803D"/></g>
+    <g class="eat-90_0"><rect x="846" y="164" width="9" height="9" fill="#39D353"/><rect x="847" y="165" width="2" height="2" fill="#86EFAC"/></g>
 
     <!-- Maze Lower Corridor Pac-Dots -->
     <rect x="282" y="204" width="3" height="3" fill="#FDE047" opacity="0.7"/>
@@ -952,6 +953,13 @@
       <rect x="645.5" y="150.5" width="3" height="3" fill="#FFFFFF"/>
       <text x="641.5" y="136.5" text-anchor="middle" class="px" font-size="8.5" font-weight="800" fill="#FACC15">+100</text>
     </g>
+    <g class="hit-fx" style="animation-delay: 14.43s;" shape-rendering="crispEdges">
+      <rect x="843.5" y="161.5" width="3" height="3" fill="#FACC15"/>
+      <rect x="854.5" y="161.5" width="3" height="3" fill="#38BDF8"/>
+      <rect x="843.5" y="172.5" width="3" height="3" fill="#22C55E"/>
+      <rect x="854.5" y="172.5" width="3" height="3" fill="#FFFFFF"/>
+      <text x="850.5" y="158.5" text-anchor="middle" class="px" font-size="8.5" font-weight="800" fill="#FACC15">+100</text>
+    </g>
 
     <!-- Bottom Legend inside Arena -->
     <text x="268" y="242" class="px" font-size="8.5" font-weight="700" fill="#FACC15">PEAK WEEK: JUL</text>
@@ -967,7 +975,7 @@
     <rect x="254" y="74" width="620" height="180" fill="url(#crtScanlines)"/>
 
     <!-- Bottom Status Ticker -->
-    <text x="24" y="276" class="px" font-size="10" font-weight="700" fill="#94A3B8">&gt; GITHUB.COM/FHARIYADI-DEV · 40 ACTIVE DAYS · BEST STREAK 5D · PEAK JUL</text>
+    <text x="24" y="276" class="px" font-size="10" font-weight="700" fill="#94A3B8">&gt; GITHUB.COM/FHARIYADI-DEV · 41 ACTIVE DAYS · BEST STREAK 5D · PEAK JUL</text>
     <text x="874" y="276" text-anchor="end" class="px" font-size="10" font-weight="800" fill="#4ADE80">SHIELD [████████] 100%</text>
 
     <!-- Bottom Pixel Accent Stripe -->
